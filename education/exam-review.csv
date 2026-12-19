@@ -1,0 +1,6 @@
+Case,Individual_deadline,Receipt,Answer_record,Gradebook,Questions_exposed,Decision,Owner,Evidence_needed,Next_update,Message_to_student
+E01,12:00 PM,11:43 AM,Complete matched submission,Blank,No,,,,,
+E02,12:00 PM,None,Draft saved 11:44 AM,In progress,No,,,,,
+E03,12:30 PM,None,Draft saved 11:44 AM,In progress,No,,,,,
+E04,12:00 PM,11:43 AM,No matching file,Blank,Unknown,,,,,
+E05,12:00 PM,None,Draft saved 11:44 AM,In progress,Yes,,,,,

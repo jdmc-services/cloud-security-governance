@@ -1,5 +1,7 @@
 # Cloud Security Governance & Executive Readiness
 
+**Education exercise** · [Should all 600 students retake the final?](education/README.md) Review five exam records and compare your decisions with the facilitator’s key.
+
 **FinTech exercise** · [Would you retry 1,500 payments?](fintech/README.md) Run a 15-minute drill with five sample orders and a reconciliation worksheet.
 
 **A service came back online in 78 minutes. Did recovery succeed?**
