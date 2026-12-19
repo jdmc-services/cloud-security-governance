@@ -1,5 +1,7 @@
 # Cloud Security Governance & Executive Readiness
 
+**FinTech exercise** · [Would you retry 1,500 payments?](fintech/README.md) Run a 15-minute drill with five sample orders and a reconciliation worksheet.
+
 **A service came back online in 78 minutes. Did recovery succeed?**
 
 The business allowed two hours of downtime and 30 minutes of lost orders. The restored database was 45 minutes behind. The team beat the time target and still missed a business commitment.

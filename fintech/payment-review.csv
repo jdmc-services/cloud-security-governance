@@ -1,0 +1,6 @@
+Order,Order_USD,Restored_ledger,Attempt_1,Status_1,Amount_1_USD,Attempt_2,Status_2,Amount_2_USD,Next_action,Owner,Evidence_needed,Next_review_time,Customer_update
+A101,80,Missing,P201,Settled,80,,,,,,,,
+A102,80,Missing,P202,Pending,80,,,,,,,,
+A103,80,Missing,P203,Failed,80,,,,,,,,
+A104,80,Missing,P204,Settled,60,,,,,,,,
+A105,80,Missing,P205,Settled,80,P206,Settled,80,,,,,
